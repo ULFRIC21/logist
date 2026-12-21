@@ -112,3 +112,21 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+cat << 'EOF' > .gitignore
+/Логист Диспетчер/
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+.utmp/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+.DS_Store
+EOF
